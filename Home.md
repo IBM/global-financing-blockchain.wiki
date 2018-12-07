@@ -12,7 +12,7 @@ Emerging Technologies
 
 # Description
 
-The Global Finance application with Blockchain demonstrates tracking actions to an order by the different members on the network - Buyer, Seller, Provider, Shipper, Finance Company. These actions include creating the order once a Buyer creates it, next, as the Seller contacts a Provider for the items. The tracking continues with the Shipper as the items are delivered, and finally as payments are processed to the Seller by the Finance Company. This use case addresses disputes resolution and can be applied across industry verticals to resolve disputes. This use case is demonstrated through a Node.js smart contract and a Node.js we application.
+The Global Finance application with Blockchain demonstrates tracking actions to an order by the different members on the network - Buyer, Seller, Provider, Shipper, Finance Company. These actions include creating the order once a Buyer creates it, next, as the Seller contacts a Provider for the items. The tracking continues with the Shipper as the items are delivered, and finally as payments are processed to the Seller by the Finance Company. This use case addresses disputes resolution and can be applied across industry verticals to resolve disputes. This use case is demonstrated through a Node.js smart contract and a Node.js web application.
 
 
 # Author
@@ -54,13 +54,13 @@ When you have completed this code pattern, you will understand how to:
 
 # Blog(s)
 
-Develop a Node.js blockchain application and smart contract with with IBM Blockchain Platform Extension for VS Code
+Develop a Node.js blockchain application and smart contract with the IBM Blockchain Platform Extension for VS Code
 
 -by Raheel Zubairy
 
 The IBM Blockchain Platform Extension for VS Code makes it very easy to build and test your blockchain application for a Hyperledger Fabric network. Through the extension, a developer can start working on a Node.js smart contract and package the contract by choosing an option from the extension. Next with a few clicks, developer can bring up a local instance of a Fabric network on their machine. Then they can install and instantiate the smart contract on the network, again with a few clicks and input. All of this without leaving the Visual Studio code editor where the developer is writing the smart contract.
 
-While working on the application interacting with the contract, a developer can update the ports on their network connection to the Fabric network created by the IBM Blockchain Platform Extension and directly run the application. This way a developer can  progress on developing a smart contract and testing it through an application, or work on a blockchain application while testing with a deployed smart contract. Thus really simplifying the process of creating blockchain projects for Hyperledger Fabric.
+While working on the application which is interacting with the contract, a developer can update the ports on their network connection to the Fabric network created by the IBM Blockchain Platform Extension and directly run the application. This way a developer can  progress on developing a smart contract and testing it through an application, or work on a blockchain application while testing with a deployed smart contract. Thus really simplifying the process of creating blockchain projects for Hyperledger Fabric.
 
 In this code pattern we develop a Node.js smart contract and web application for a Global Finance with blockchain use case. The members for this network include Buyer, Seller, Provider, Shipper and Financial Company. The application demonstrate how an order created by a Buyer, can be tracked as it is updated by the different members on the network.  The order is updated as it is purchased from a Seller, then the Seller can pick the Provider to get the items from. Next, the Provider will have the items shipped through a Shipper who can provide a delivery status as it is delivered to the Buyer. Once delivered and a payment is authorized by the Buyer, the Financial Company can process the payment.
 
